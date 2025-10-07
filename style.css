@@ -1,0 +1,46 @@
+.card{
+    background-image: url("./img 1.jpg");
+    width: 350px;
+    height: 460px;
+}
+
+h2{
+    color:#FFFFFF80;
+    font-weight: bold;
+    letter-spacing: 5px;
+    width: 130px;
+    height: 14px;
+    padding-top: 12px;
+    border-radius: 10px;
+    gap: 230px;
+    font-family: sans-serif;
+    text-transform: capitalize
+}
+
+p{
+    font-size: 30px;
+    font-weight: bold;
+    color:aliceblue;
+    letter-spacing: 2px;
+    font-family: Roboto;
+}
+
+h2, p{
+    margin-left: 35px
+}
+
+button{
+    width: 126px;
+    height: 44px;
+    margin-top: 175px;
+    margin-left: 35px;
+    border-radius: 5px;
+    padding: 14px 20x;
+    text-transform: uppercase;
+    background-color: #A4F422;
+    border-color: black
+}
+
+button{
+    color: black
+}
